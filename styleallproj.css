@@ -1,0 +1,23 @@
+.project-1 {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #0adb9d;
+    border-radius: 50px;
+    padding: 10px;
+}
+
+.project-1:hover {
+    background: #0ea126;
+}
+
+.project-2 {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #a3db0a;
+    border-radius: 50px;
+    padding: 10px;
+}
+
+.project-2:hover {
+    background: #84910f;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>GROUP 10</title>
+    <link rel="stylesheet" href="/index.css">
+    <link rel="stylesheet" href="/stylegeneral.css">
+</head>
+<body>
+    <header>
+        <h1 style="text-align: center">GROUP 10</h1>
+        <center>
+            <img src="ITBLogo.png" alt="LogoITB" width="250" height="125"><br><br>
+        </center>
+        <nav class="nav-header">
+            <ul>
+                <li><a class="proj1" href="Project1.html">Project 1</a></li>
+                <li><a class="proj2" href="Project2.html">Project 2</a></li>
+                <li><a class="allproj" href="allprojects.html">All Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1 style="text-align: center" class="Feature"> Our Featured Projects</h1>
+            <article class="project1">
+                <h2 style="text-align: center">Project 1</h2><h2 style="text-align: center">Teachable Machine</h2>
+                <center>
+                    <img src="TeachableMachine.png" id="AITeachableMachine" alt="AITeachableMachine"><br>
+                    <button onClick="changeImage1('TeachableMachine.png')">Image 1</button>
+                    <button onClick="changeImage1('mum.png')">Image 2</button>
+                </center>
+                <p style="text-align: center"> In this project we had to train an A.I.</p>
+                <p style="text-align: center"><a href="Project1.html">To know more click here</a></br></p>
+            </article>
+                <h1>The ITB School</h1>
+                <aside>
+                    <p>In the ITB school you can learn how to do these things and more thanks to the magnificient courses for, "DAM", "ASIXc" and more. Also you'll
+                        be able to course, the baccalaureate and a master on Cybersecurity. And remember, this is a center of excellence.
+                    </p>
+                </aside>
+            <article class="project2">
+                <h2 style="text-align: center">Project 2</h2><h2 style="text-align: center">XML & JSON</h2>
+                <center>
+                    <img src="XML.png" id="XML" a="XML"><br>
+                    <button onClick="changeImage2('XML.png')">Image 1</button>
+                    <button onClick="changeImage2('lexml.png')">Image 2</button>
+                    <button onClick="changeImage2('json.png')">Image 3</button>
+                </center>
+                <p style="text-align: center"> In this project we had to use XML format and make JSONs</p>
+                <p style="text-align: center"><a href="Project2.html">To know more click here</a></br></p>
+            </article>
+        </section>
+        <section class="section-section">
+            <h2 style="text-align: center"> If you want to see all of our projects</h2>
+            <p style="text-align: center"><a href="allprojects.html">Click here</a></br></p>
+        </section>
+    </main>
+    <footer>
+        <h3 style="text-align: center">Having problems with our page?</h3>
+        <p style="text-align: center">Contact us with the Contact Forms<br><a href="forms.html?name=&email=&message=" target="_blank">Contact Form</a></br></p>
+        <p style="text-align: center"> Elian Salvador Inc.</p>
+    </footer>
+
+    <script>
+        function changeImage1(fileName) {
+            img = document.querySelector("#AITeachableMachine");
+            img.setAttribute("src", fileName);
+        }
+        function changeImage2(fileName) {
+            img = document.querySelector("#XML");
+            img.setAttribute("src", fileName);
+        }
+    </script>
+
+    <script>
+        window.addEventListener("scroll", () => {
+            nav = document.querySelector(".nav-header");
+            nav.classList.toggle("sticky", scrollY > 250);
+        });
+    </script>
+
+    <script>
+        document.querySelectorAll(".nav-header a").forEach(btn => { 
+            btn.onmouseenter = () => btn.style.transform = "scale(1.2)"; 
+            btn.onmouseleave = () => btn.style.transform = "scale(1)"; 
+        });
+    </script>
+</body>
+</html>
